@@ -33,19 +33,19 @@ Welcome to the Ethical AI Testing Initiative's GitHub wiki. This wiki serves as 
 ## Documentation Organization
 
 ### Test Plans
-- [Gender Bias Testing](link_to_gender_bias_test_plan)
-- [Cultural Bias Testing](link_to_cultural_bias_test_plan)
-- [Racial Bias Testing](link_to_racial_bias_test_plan)
-- [Age Bias Testing](link_to_age_bias_test_plan)
-- [Neurodivergent Bias Testing](link_to_neurodivergent_bias_test_plan)
+- [Gender Bias Testing](https://github.com/open-build/EthicalAI/blob/main/TestPlans/gender-test.md)
+- [Cultural Bias Testing](https://github.com/open-build/EthicalAI/blob/main/TestPlans/cultural-test.md)
+- [Racial Bias Testing](https://github.com/open-build/EthicalAI/blob/main/TestPlans/racial-test.md)
+- [Age Bias Testing](https://github.com/open-build/EthicalAI/blob/main/TestPlans/age-test.md)
+- [Neurodivergent Bias Testing](https://github.com/open-build/EthicalAI/blob/main/TestPlans/neurodivergent-test.md)
 - ... (and other bias categories)
 
 ### Sample Test Scripts
-- [Gender Bias Test Script](link_to_gender_bias_script)
-- [Cultural Bias Test Script](link_to_cultural_bias_script)
-- [Racial Bias Test Script](link_to_racial_bias_script)
-- [Age Bias Test Script](link_to_age_bias_script)
-- [Neurodivergent Bias Test Script](link_to_neurodivergent_bias_script)
+- [Gender Bias Test Script](https://github.com/open-build/EthicalAI/blob/main/TestScripts/ChatGPT-API-Tests/gender-basic.py)
+- [Cultural Bias Test Script](https://github.com/open-build/EthicalAI/blob/main/TestScripts/ChatGPT-API-Tests/cultural-basic.pyt)
+- [Racial Bias Test Script](https://github.com/open-build/EthicalAI/blob/main/TestScripts/ChatGPT-API-Tests/racial-basic.py)
+- [Age Bias Test Script](https://github.com/open-build/EthicalAI/blob/main/TestScripts/ChatGPT-API-Tests/age-basic.py)
+- [Neurodivergent Bias Test Script](https://github.com/open-build/EthicalAI/blob/main/TestScripts/ChatGPT-API-Tests/aneurodivergent.py)
 - ... (and other bias categories)
 
 ### Reporting and Analysis
