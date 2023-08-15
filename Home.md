@@ -49,17 +49,16 @@ Welcome to the Ethical AI Testing Initiative's GitHub wiki. This wiki serves as 
 - ... (and other bias categories)
 
 ### Reporting and Analysis
-- [Gender Bias Analysis Report](link_to_gender_bias_analysis)
-- [Cultural Bias Analysis Report](link_to_cultural_bias_analysis)
-- [Racial Bias Analysis Report](link_to_racial_bias_analysis)
-- [Age Bias Analysis Report](link_to_age_bias_analysis)
-- [Neurodivergent Bias Analysis Report](link_to_neurodivergent_bias_analysis)
+- [Gender Bias Analysis Report - In Summary](https://github.com/open-build/EthicalAI/blob/main/Reporting/Summary.ipynb)
+- [Cultural Bias Analysis Report](https://github.com/open-build/EthicalAI/blob/main/Reporting/Summary.ipynb)
+- [Racial Bias Analysis Report](https://github.com/open-build/EthicalAI/blob/main/Reporting/Summary.ipynb)
+- [Age Bias Analysis Report](https://github.com/open-build/EthicalAI/blob/main/Reporting/Summary.ipynb)
+- [Neurodivergent Bias Analysis Report](https://github.com/open-build/EthicalAI/blob/main/Reporting/Summary.ipynb)
 - ... (and other bias categories)
 
 ### Resources and References
-- [Ethical AI Guidelines](link_to_ethical_ai_guidelines)
-- [Bias Mitigation Techniques](link_to_bias_mitigation_techniques)
-- [External Research Papers](link_to_external_research_papers)
+- [Ethical AI Guidelines](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)
+- [IBM AI Ethics](https://www.ibm.com/topics/ai-ethics)
 
 ## Join the Initiative
 
